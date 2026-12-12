@@ -1,0 +1,11 @@
+*.vvp
+*.vcd
+*.wdb
+*.jou
+*.log
+.Xil/
+__pycache__/
+.ipynb_checkpoints/
+hardware_output.hex
+fpga_hardware_output.hex
+hardware_vs_software.png
